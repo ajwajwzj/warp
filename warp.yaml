@@ -50,7 +50,7 @@ proxies:
       - 8.8.8.8
   - name: WARP-2
     type: wireguard
-    server: 162.159.192.184
+    server: 162.159.192.2
     port: 2408
     ip: 172.16.0.2
     ipv6: 2606:4700:110:84ea:fe5a:de0:f403:669
@@ -64,7 +64,7 @@ proxies:
       - 8.8.8.8
   - name: WARP-3
     type: wireguard
-    server: 162.159.192.227
+    server: 162.159.192.4
     port: 2408
     ip: 172.16.0.2
     ipv6: 2606:4700:110:84ea:fe5a:de0:f403:669
@@ -83,8 +83,8 @@ proxy-groups:
       - WARP-1
       - WARP-2
       - WARP-3
-    url: https://www.gstatic.com/generate_204
-    interval: 300
+    url: https://cp.cloudflare.com/generate_204
+    interval: 180
     timeout: 5000
     lazy: false
   - name: PROXY
